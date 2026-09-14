@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Priyya Rathod 👋
 
-<!--
-**PriyyaaRathod/PriyyaaRathod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student learning **Python** and exploring the world of **Artificial Intelligence**. I'm currently building my foundations in programming, problem-solving, and machine learning concepts — and documenting the journey here on GitHub.
 
-Here are some ideas to get you started:
+## 🌱 About Me
+- 🎓 Student passionate about Python and AI
+- 💡 Learning Python from the ground up — syntax, data structures, and clean code habits
+- 🤖 Curious about AI and machine learning, exploring libraries like NumPy, pandas, and scikit-learn
+- 🔭 Working on small projects to practice what I learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+`Python` · `Git & GitHub` · `Jupyter Notebook` · `NumPy` · `pandas` · `Visual Studio Code`
+
+## 🎯 Currently Learning
+- Python fundamentals → object-oriented programming
+- Basics of machine learning
+- Version control workflows with Git and GitHub
+
+## 📫 Let's Connect
+- Email: priyyaarathod@gmail.com
+
+---
+*This profile is a work in progress, just like my skills — updates coming as I learn!*
