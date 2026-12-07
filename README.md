@@ -25,4 +25,4 @@ influences decision quality in real-world settings.
 ## 📬 Let's Connect
 
 - Email: priyyaarathod@gmail.com
-- LinkedIn: [Priya Rathod](your LinkedIn URL)
+- LinkedIn: [Priya Rathod] www.linkedin.com/in/priyarathod15
