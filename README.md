@@ -1,23 +1,28 @@
-# Hi, I'm Priyya Rathod 👋
+# Hi, I'm Priya Rathod 👋
 
-I'm a student learning **Python** and exploring the world of **Artificial Intelligence**. I'm currently building my foundations in programming, problem-solving, and machine learning concepts — and documenting the journey here on GitHub.
+I'm an AI researcher and recent B.E. graduate in Information Technology
+from Government Engineering College, Bhavnagar (CGPA 8.46/10).
 
-## 🌱 About Me
-- 🎓 Student passionate about Python and AI
-- 💡 Learning Python from the ground up — syntax, data structures, and clean code habits
-- 🤖 Curious about AI and machine learning, exploring libraries like NumPy, pandas, and scikit-learn
-- 🔭 Working on small projects to practice what I learn
+My research focuses on **AI transparency, explainability, and human trust** —
+specifically, how people interpret and act on AI outputs in high-stakes domains.
 
-## 🛠️ Tools & Technologies
-`Python` · `Git & GitHub` · `Jupyter Notebook` · `NumPy` · `pandas` · `Visual Studio Code`
+I'm currently running a structured survey study on how perceived AI transparency
+influences decision quality in real-world settings.
 
-## 🎯 Currently Learning
-- Python fundamentals → object-oriented programming
-- Basics of machine learning
-- Version control workflows with Git and GitHub
+## 🔬 What I Research
 
-## 📫 Let's Connect
+- Explainable AI (interpretability, SHAP-based explanations)
+- Human-AI interaction and trust calibration
+- Responsible and fair AI systems
+- AI in healthcare and biomedical decision-making
+
+## 📌 Currently
+
+- Designing a survey study on AI transparency and decision quality
+- Reading: interpretability, human-AI trust, and responsible AI literature
+- Preparing to submit early-stage findings to research venues in 2027
+
+## 📬 Let's Connect
+
 - Email: priyyaarathod@gmail.com
-
----
-*This profile is a work in progress, just like my skills — updates coming as I learn!*
+- LinkedIn: [Priya Rathod](your LinkedIn URL)
